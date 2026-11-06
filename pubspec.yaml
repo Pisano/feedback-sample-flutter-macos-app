@@ -1,0 +1,26 @@
+name: pisano_feedback_desktop_flutter_sdk_example
+description: Sample macOS and Windows app for the Pisano Feedback desktop SDK.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pisano_feedback_desktop_flutter_sdk:
+    git:
+      url: https://github.com/Pisano/feedback-desktop-flutter-sdk.git
+      ref: ff17b7337237eb86917e7ac19227a0973ece0490
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
