@@ -1,5 +1,5 @@
 name: pisano_feedback_desktop_flutter_sdk_example
-description: Sample macOS and Windows app for the Pisano Feedback desktop SDK.
+description: Sample macOS app for the Pisano Feedback desktop SDK.
 publish_to: none
 version: 1.0.0+1
 
